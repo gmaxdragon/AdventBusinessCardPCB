@@ -1,3 +1,5 @@
 # AdventBusinessCardPCB
 A big PCB business card that is extremely sick and heavily personalized.
 This is a massive PCB I have made that functions as a business card too. It is shaped like the logo of my project and has a qr code to the public repo for it. I worked extremely hard on it and added a kanji character and some katakana characters that represent what I'm doing and I spent tons of time on this. I like it  a lot and very much so that I honestly might buy it. By the way, the final price is $63.95 which is extremely expensive. No AI was used and it was fully my hard work as seen on the Lapse which hopefully works. I worked through tons of errors and an annoying DRC but despite everything, I was still able to make it in time.
+<img width="837" height="402" alt="Screenshot 2026-12-17 202008" src="https://github.com/user-attachments/assets/07d6d0ad-b7ab-41cb-b7b9-22234402794d" />
+<img width="795" height="366" alt="Screenshot 2026-12-17 202025" src="https://github.com/user-attachments/assets/4b66392f-8cfc-4f52-ac99-f55e8a585deb" />
